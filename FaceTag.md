@@ -11,3 +11,6 @@ The networking app that makes making new friends a game.
 7. Make a friend.
 8. Capture more pictures and utilize our points system to get a higher 
 
+Back-end files have their own Github page here: https://github.com/2J/NHacks-backend
+
+### Winner of NHacks 2016 Most Promising Future Startup award.
