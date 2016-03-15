@@ -9,4 +9,5 @@ The networking app that makes making new friends a game.
 5. We will send to you their connected social media profiles (eg. Facebook, LinkedIn, Twitter, etc.)
 6. You choose which accounts you want to connect with.
 7. Make a friend.
-8. Capture more pictures and utilize our points system to get a higher score.
+8. Capture more pictures and utilize our points system to get a higher 
+
